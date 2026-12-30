@@ -1,24 +1,21 @@
+# Ittefaq Clinic Website
 
-# Ittefaq Clinic Website & Digital Presence
-
-A professional website and digital presence project for Ittefaq Homeopathic Clinic, Sargodha.
+A website built for Ittefaq Homeopathic Clinic in Sargodha, Pakistan. It uses HTML, CSS, JavaScript, and WebP clinic photos.
 
 ## Live Website
+
 [Visit the Live Website](https://ittefaq-homeopathic-clinic-sargodha.netlify.app/)
 
-## My Contributions
-- Website design and development
-- Responsive website layout
-- Google Business Profile management
-- Logo and banner design
-- Business photography
-- Digital branding and online presence
+## Files
 
-## Technologies
+- `index.html` - main page
+- `styles.css` - page styles
+- `main.js` - interactive scripts
+- `clinic-desk.webp`, `clinic-front.webp`, `clinic-reception.webp`, `dr-sajid-rafiq.webp`, `logo.webp` - clinic photos and logo
+
+## Built With
+
 - HTML
 - CSS
 - JavaScript
-- Netlify
-
-## Project
-Developed and managed the clinic's digital presence, bringing its website, branding, photography and business information together in one online experience.
+- WebP images
