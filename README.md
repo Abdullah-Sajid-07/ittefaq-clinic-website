@@ -4,7 +4,7 @@ A website built for Ittefaq Homeopathic Clinic in Sargodha, Pakistan. It uses HT
 
 ## Live Website
 
-[Visit the Live Website](https://ittefaq-homeopathic-clinic-sargodha.netlify.app/)
+[Visit the Live Website](https://ittefaq-clinic-website-production.up.railway.app)
 
 ## Files
 
