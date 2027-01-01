@@ -11,7 +11,7 @@
     2: [540, 1260],
     3: [540, 1260],
     4: [540, 1260],
-    5: [540, 1440],
+    5: [540, 720],
     6: [540, 1260]
   };
   var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
